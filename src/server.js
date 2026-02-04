@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // src/server.js
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
